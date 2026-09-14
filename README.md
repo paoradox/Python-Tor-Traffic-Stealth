@@ -94,4 +94,4 @@ Python-Tor-Traffic-Stealth/
 
 ## License
 
-Not specified.
+Apache License 2.0
